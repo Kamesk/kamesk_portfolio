@@ -92,28 +92,17 @@ Behind the scenes, I designed its knowledge layer and agent workflows to continu
 					<section id = "experience">
 					<h2>Experience</h2>
 
-					<br>X4 consultancy - AI Engineer(Contract) <br>Feb 2025 – Present</h5>
-							<p style="text-align: justify;"></p><span class="image left"><img src="images/x4.jpeg" alt="" /></span>When media chaos met automation, I deployed a multi-agent AI system that could listen, learn, and lead.
+					<br>X4 consultancy - AI Engineer(Contract) <br>Sep 2024 – Nov 2026</h5>
+							<p style="text-align: justify;"></p><span class="image left"><img src="images/x4.jpeg" alt="" /></span>Outreach at X4 ran on manual effort. Associates worked through Primavera P6 data by hand to work out how to reach each client. I was brought in to turn that into a product. I led the pilot batch production deployment of a GenAI sales and cold-outreach platform, built as a scalable SaaS that plugs into a client's enterprise CRM ecosystem and automates outreach, engagement workflows and conversational intelligence. Paired with Primavera P6 and a data-mining tool, it became a combined product. Two new enterprise clients signed on, bringing in £29,999 a year in subscriptions. The same automation took about 0.35 FTE of manual work off the unit, roughly 14 hours a week.
 
-						With just one input — a prompt from leadership — the ARIA Agent took over entire media marketing and outreach operations, filtering out noise and delivering only top-grade, insight-rich information to decision-makers. It wasn’t just smart. It was strategic.
+Underneath it, I led a team of 3 to productize a ticket-driven multi-agent automation platform. I designed an intelligent LLM routing layer across Amazon Nova, Ollama, OpenAI and Claude, so every request reached the right model at the right cost. Agents got scoped access to finance, marketing, Teams, Whiteboard and Azure services. Around it I built the CI/CD, governance and observability stack, including real-time drift-detection telemetry from the Orchestrator's metadata. Token costs dropped by 35% while enterprise quality held, and autoscaling absorbed production traffic spikes.
 
-						To ground this intelligence, I vectorized BaseOne’s data archives and ingested them into DynamoDB, transforming fragmented information into a structured knowledge base for ARIA. The result? Conversations that weren’t just reactive — they were context-aware, proactive, and deeply relevant.
+Conversations needed memory that never went stale, so I engineered state for the Orchestrator agent. A WAL-backed persistent store holds long-term conversational state, a TTL-bound session cache holds short-term context, and CDC keeps the two in sync so no agent reads a stale state. Average resolution time fell by 72 seconds per session in production.
 
-						But knowledge wasn’t meant to sit idle. Using MCP triggers, I wired ARIA directly into Microsoft Teams, turning a chat message or a social cue into scheduled CEO meetings, task assignments, and cross-functional command execution — all from a Teams channel.
-
-						Leadership asked for visibility, and I delivered: Power BI dashboards integrated with ARIA, surfacing real-time analytics on social sentiment, outreach performance, and agentic engagement across channels. These weren’t static charts — they pulsed with data, fed live through Lambda + Lang pipelines, auto-refreshed with each AI-driven customer insight.
-
-						Meanwhile, I wore another hat — building end-to-end ML architectures for client Curzon, aligning AWS-based systems with strict enterprise ML governance. From scalable infrastructure to compliance-locked model deployment, I led with precision.
-
-						In parallel, Project ARIA’s performance monitoring became a solo mission. I embedded telemetry hooks, drift detection, and live alerting, ensuring SLA compliance across environments — even in chaos.
-
-						As the solution matured, I productized ARIA as a LinkedIn outreach SaaS tool, integrating with client CRMs to supercharge engagement. The result? Two new clients signed and a measurable leap in automation ROI.
-
-						Behind the scenes, I played with a powerful toolkit:
-						Power BI, FastAPI, HighLevelCRM, LinkedIn API, Unipile, Azure Dataflows, AWS S3, LangChain tools, Lambda, Docker, GitHub — each one a cog in a dynamic machine that brought my AI agents to life.</p>
+I also reworked the RAG pipeline. Quantized metadata, context-aware inference, enterprise guardrails and secure semantic retrieval sat behind intelligent outreach recommendations. P95 latency fell from 1.2 seconds to 0.32 seconds. For the pilot's shared SOP pipelines I added TTL-based cache Lambda layers, async event-driven microservices, Redis and in-memory vector caches, and adaptive batching. That cut latency by 40% and reduced token re-computation. Legacy operations became automated data-mining and filtering, tailored to the stakeholder's own business problems.</p>
 						<br>
 
-					<br>Amazon - Sr Automations Associate <br>Jun 2018 – Nov 2022</h5>
+					<br>Amazon - Sr Automations Associate <br>Nov 2019 – Aug 2022</h5>
 							<p style="text-align: justify;"></p><span class="image left"><img src="images/amazon.jpg" alt="" /></span>Retail returns were quietly eroding margins across 17 global marketplaces. I was brought in to turn scattered data, seasonal volatility, and inconsistent pricing signals into something predictable and actionable.
 
 I built four end-to-end machine learning systems focused on returns reduction and seasonal forecasting. Starting from raw transactional and review data, I cleaned, engineered, and structured large-scale datasets into reliable training pipelines. Forecasting models (including SARIMA and gradient-based approaches) were designed to capture seasonal demand shifts, competitive movements, and promotional effects—enabling smarter pricing and inventory strategies across regions.
@@ -130,7 +119,7 @@ What began as fragmented retail data became a coordinated, production-grade ML p
 								<p style="text-align: justify;">
 								  <span class="image right"><img src="images/scb.jpg" alt="" /></span>
 								  &nbsp;Standard Chartered Bank - Automation Engineer<br>
-								  Oct 2015 –Jan 2018
+								  Jun 2017 –Sep 2019
 								</p></span>As an Operational Automation Engineer,I had to unleash the power of automation and improve efficiency. Armed with my toolkits like Selenium and Requests, to reduce  manual tasks and human error.
 
 								My first challenge was a sea of data trapped in websites. Using Selenium and Beautiful Soup, I crafted web-scraping tools, like digital nets, to capture this valuable information. These tools not only automated data extraction but also reduced manual errors, making the data cleaner and more reliable.
@@ -143,6 +132,9 @@ What began as fragmented retail data became a coordinated, production-grade ML p
 								
 								In the end, it wasn't just about numbers, though the 0.11% reduction in human errors and $4 million saved are certainly achievements to be proud of. It was about empowering my team, streamlining operations, and creating a culture of continuous improvement. The story of the Automation Alchemist, I believe, is just beginning.</p>
 								<br>
+						<br>Citi - Associate <br>Nov 2015 – Jan 2017</h5>
+							<p style="text-align: justify;"></p><span class="image left"><img src="images/amazon.jpg" alt="" /></span>In banking, the work was careful, repetitive and high-stakes, and that made it a good place to learn automation. I started by taking manual data entry and KYC data off people's hands, building Selenium and Python scripts that fed retail software. Alongside that, I maintained Enhanced and Customer Due Diligence for high-risk financial institutions and clients under BSA/AML requirements, and built the scripts to match. I ran adverse media and sanctions screening through LexisNexis to surface reputational risks, assessed the risk indicators and negative-media findings, and escalated concerns to FCC before any data was scraped or ingested. I also prepared automation MI reports, helped prioritize workflows, escalated issues and optimized the scripts as the work grew.
+</p>
 						</section id = skills>
 						<section class="skills">
 							<h2>Skill stack</h2>
